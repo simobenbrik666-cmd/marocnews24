@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>article-investissements</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="Images/favicon-32x32.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    
+<!-- TOP BAR -->
+<div class="top-bar">
+    <span>Trending : Auto / Économie / Sport</span>
+    <span id="current-date"></span>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-left">
+        <img src="Images/Logo.jpeg"  class="logo" alt="MarocNews24">
+    </div>
+    <h1 class="site-name">MAROCNEWS24</h1>
+</header>
+<body>
+
+<!-- MOBILE HEADER -->
+<div class="mobile-header">
+  <button id="mobileMenuBtn">☰</button>
+  <span class="mobile-logo">MAROCNEWS24</span>
+  <button id="mobileSearchBtn">🔍</button>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-mobile" id="closeMobileMenu">✕</button>
+
+  <nav class="mobile-links">
+    <a href="index.html">Accueil</a>
+    <a href="politique.html">Politique</a>
+    <a href="sport.html">Sport</a>
+    <a href="economie.html">Économie</a>
+    <a href="technologie.html">Technologie</a>
+    <a href="automobile.html">Automobile</a>
+    <a href="a-propos.html">À propos</a>
+  </nav>
+
+  <div class="mobile-search">
+    <input type="search" placeholder="Rechercher…">
+  </div>
+
+  <div class="mobile-social">
+    <a href="#">📸</a>
+    <a href="#">💬</a>
+    <a href="#">💼</a>
+  </div>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <button class="close-search" id="closeSearch">✕</button>
+
+  <input
+    type="search"
+    id="searchInput"
+    placeholder="Rechercher un article, un sujet…"
+  >
+</div>
+
+<!-- MENU -->
+<nav class="menu">
+    <nav class="menu">
+
+ <!-- Bouton hamburger -->
+  <button class="hamburger" id="openMenu" aria-label="Menu">
+    ☰
+  </button>
+</nav>
+    <a href="index.html">Accueil</a>
+    <a href="politique.html">Politique</a>
+    <a href="sport.html">Sport</a>
+    <a href="economie.html">Économie</a>
+    <a href="technologie.html">Technologie</a>
+    <a href="automobile.html">Automobile</a>
+    <a href="a-propos.html">À propos</a>
+    
+ <div class="nav-right">
+  <form class="search-form" onsubmit="return false;">
+    <input 
+      type="search"
+      id="searchInput"
+      placeholder="Rechercher..."
+    >
+    <button type="submit">🔍</button>
+  </form>
+</div>
+
+    <!-- Réseaux sociaux -->
+    <div class="social-icons">
+        <a href="https://www.instagram.com/abid.abdel2" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://wa.me/212622517368" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/abid-abdel" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+    </div>
+
+</div>
+
+</nav>
+
+</div>
+</header>
+
+<!-- MOBILE QUICK MENU -->
+<div class="mobile-quick-menu">
+  <a href="index.html">
+    <span class="icon">🏠</span>
+    <span class="label">Accueil</span>
+  </a>
+  <a href="politique.html">
+    <span class="icon">🏛️</span>
+    <span class="label">Politique</span>
+  </a>
+  <a href="sport.html">
+    <span class="icon">⚽</span>
+    <span class="label">Sport</span>
+  </a>
+  <a href="economie.html">
+    <span class="icon">📊</span>
+    <span class="label">Éco</span>
+  </a>
+  <a href="technologie.html">
+    <span class="icon">💻</span>
+    <span class="label">Tech</span>
+  </a>
+  <a href="automobile.html">
+    <span class="icon">🚗</span>
+    <span class="label">Auto</span>
+  </a>
+</div>
+
+
+<main class="container article-page">
+  <article class="main-article">
+    <!-- CATÉGORIE -->
+   
+<span class="tag economie">ÉCONOMIE</span>
+    <!-- TITRE -->
+    <h1 class="article-title"> Investissements étrangers : le Maroc renforce son attractivité</h1>
+
+    <div class="article-meta">
+    MarocNews24 · 02 Février 2026 · <span class="author">Par Abid Talib</span>
+</div>
+
+<!-- IMAGE HERO -->
+    <div class="article-image">
+      <img src="Images/inves.jpg" alt="investissements">
+    </div>
+    
+    <p class="article-excerpt">
+        Plusieurs projets structurants confirment la position du Maroc comme
+        hub économique régional en Afrique et en Méditerranée.
+    </p>
+
+    <div class="article-content">
+
+        <h3>Un climat favorable aux investisseurs</h3>
+        <p>
+            Le Maroc continue d’attirer les investissements étrangers grâce à
+            une stabilité macroéconomique, des réformes structurelles et un
+            environnement des affaires en constante amélioration.
+        </p>
+
+        <h3>Des secteurs stratégiques en première ligne</h3>
+        <p>
+            L’automobile, l’aéronautique, les énergies renouvelables et les
+            infrastructures figurent parmi les secteurs les plus attractifs
+            pour les investisseurs internationaux.
+        </p>
+
+        <h3>Le Maroc, hub régional confirmé</h3>
+        <p>
+            Grâce à sa position géographique stratégique et à ses accords
+            commerciaux, le Royaume s’impose comme une plateforme régionale
+            reliant l’Europe, l’Afrique et le Moyen-Orient.
+        </p>
+
+        <h3>Perspectives économiques positives</h3>
+        <p>
+            Les autorités tablent sur une poursuite de la dynamique
+            d’investissement afin de soutenir la croissance, l’emploi et la
+            compétitivité de l’économie nationale.
+        </p>
+
+    </div>
+<a href="economie.html" class="read-more">← Retour à Économie</a>
+</main>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <h3>📩 Ne ratez aucune actualité</h3>
+    <p>
+      Recevez chaque semaine les articles essentiels de
+      <strong>MarocNews24</strong> directement dans votre boîte mail.
+    </p>
+
+    <form class="newsletter-form">
+      <input 
+        type="email" 
+        placeholder="Votre adresse email"
+        required
+      >
+      <button type="submit">S’abonner</button>
+    </form>
+
+    <small>
+      Pas de spam. Désinscription possible à tout moment.
+    </small>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-contact">
+
+  <div class="footer-inner">
+    <span class="footer-title">Contact</span>
+
+    <div class="footer-links">
+      <a href="mailto:abid.abdel2@gmail.com">📧 abid.abdel2@gmail.com</a>
+      <a href="https://wa.me/212622517368" target="_blank">📱 +212 622 517 368</a>
+      <a href="https://www.instagram.com/abid.abdel2" target="_blank">📸 @abid.abdel2</a>
+      <a href="https://www.linkedin.com/in/abid-abdel" target="_blank">💼 abid abdel</a>
+    </div>
+
+    <div class="footer-copy">
+      © 2026 MarocNews24 — Tous droits réservés
+    </div>
+  </div>
+
+</footer>
+
+
+<!-- SCRIPT MENU ACTIF -->
+    <script>
+      const currentPage = window.location.pathname.split("/").pop();
+
+      document.querySelectorAll(".menu a").forEach(link => {
+        if (link.getAttribute("href") === currentPage) {
+          link.classList.add("active");
+        }
+      });
+    </script>
+
+<!-- MENU OVERLAY -->
+<div class="menu-overlay" id="menuOverlay">
+  <div class="menu-panel">
+
+    <div class="menu-header">
+      <span>Suivez-nous sur :</span>
+      <button class="close-btn" id="closeMenu">✕</button>
+    </div>
+
+    <!-- ICÔNES SOCIALES -->
+    <div class="menu-social">
+      <a href="https://www.instagram.com/abid.abdel2" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://wa.me/212622517368" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/in/abid-abdel" target="_blank" aria-label="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+    </div>
+
+    <ul class="menu-links">
+      <li><a href="index.html">Tous les articles</a></li>
+      <li><a href="politique.html">Politique</a></li>
+      <li><a href="economie.html">Économie</a></li>
+      <li><a href="technologie.html">Technologie</a></li>
+      <li><a href="sport.html">Sport</a></li>
+      <li><a href="automobile.html">Automobile</a></li>
+      <li><a href="a-propos.html">À propos</a></li>
+    </ul>
+
+  </div>
+</div>
+
+<script>
+  const openMenu = document.getElementById("openMenu");
+  const closeMenu = document.getElementById("closeMenu");
+  const menuOverlay = document.getElementById("menuOverlay");
+
+  openMenu.addEventListener("click", () => {
+    menuOverlay.classList.add("active");
+  });
+
+  closeMenu.addEventListener("click", () => {
+    menuOverlay.classList.remove("active");
+  });
+</script>
+
+<script>
+const dateElement = document.getElementById("current-date");
+
+const options = {
+    weekday: 'long',
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric'
+};
+
+const today = new Date();
+dateElement.textContent = today.toLocaleDateString('fr-FR', options);
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  console.log("✅ Script chargé");
+
+  const input = document.querySelector("#searchInput");
+  const cards = document.querySelectorAll(".side-card");
+
+  console.log("🔍 Input trouvé :", input);
+  console.log("📰 Nombre d’articles :", cards.length);
+
+  if (!input || cards.length === 0) {
+    console.error("❌ Input ou articles introuvables");
+    return;
+  }
+
+  input.addEventListener("input", () => {
+    const value = input.value.toLowerCase();
+    console.log("⌨️ Recherche :", value);
+
+    cards.forEach(card => {
+      const match = card.textContent.toLowerCase().includes(value);
+      card.style.display = match ? "" : "none";
+    });
+  });
+
+  input.addEventListener("keydown", e => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      console.log("⛔ Entrée bloquée");
+    }
+  });
+});
+</script>
+<script>
+const searchPanel = document.getElementById("searchPanel");
+document.getElementById("openSearch").onclick = () => {
+  searchPanel.style.display = "block";
+  document.getElementById("searchInput").focus();
+};
+document.getElementById("closeSearch").onclick = () => {
+  searchPanel.style.display = "none";
+};
+</script>
+<script>
+const mobileMenu = document.getElementById("mobileMenu");
+
+document.getElementById("mobileMenuBtn").onclick = () => {
+  mobileMenu.classList.add("active");
+};
+
+document.getElementById("closeMobileMenu").onclick = () => {
+  mobileMenu.classList.remove("active");
+};
+</script>
+
+<script>
+const searchOverlay = document.getElementById("searchOverlay");
+const openSearchBtn = document.getElementById("mobileSearchBtn");
+const closeSearchBtn = document.getElementById("closeSearch");
+const searchInput = document.getElementById("searchInput");
+
+openSearchBtn.onclick = () => {
+  searchOverlay.classList.add("active");
+  setTimeout(() => searchInput.focus(), 300);
+};
+
+closeSearchBtn.onclick = () => {
+  searchOverlay.classList.remove("active");
+};
+</script>
+</html>

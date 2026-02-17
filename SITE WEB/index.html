@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>MarocNews24 | Actualité marocaine</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" sizes="32x32" href="Images/favicon-32x32.png">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+</head>
+<body>
+    
+<!-- TOP BAR -->
+<div class="top-bar">
+    <span>Trending : Auto / Économie / Sport</span>
+    <span id="current-date"></span>
+</div>
+
+<!-- HEADER -->
+<header class="header">
+    <div class="header-left">
+        <img src="Images/Logo.jpeg"  class="logo" alt="MarocNews24">
+    </div>
+    <h1 class="site-name">MAROCNEWS24</h1>
+</header>
+
+
+<!-- MOBILE HEADER -->
+<div class="mobile-header">
+  <button id="mobileMenuBtn">☰</button>
+  <span class="mobile-logo">MAROCNEWS24</span>
+  <button id="mobileSearchBtn">🔍</button>
+</div>
+
+<!-- MOBILE MENU -->
+<div class="mobile-menu" id="mobileMenu">
+  <button class="close-mobile" id="closeMobileMenu">✕</button>
+
+  <nav class="mobile-links">
+    <a href="index.html">Accueil</a>
+    <a href="politique.html">Politique</a>
+    <a href="sport.html">Sport</a>
+    <a href="economie.html">Économie</a>
+    <a href="technologie.html">Technologie</a>
+    <a href="automobile.html">Automobile</a>
+    <a href="a-propos.html">À propos</a>
+  </nav>
+
+  <div class="mobile-search">
+    <input type="search" placeholder="Rechercher…">
+  </div>
+
+  <div class="mobile-social">
+    <a href="#">📸</a>
+    <a href="#">💬</a>
+    <a href="#">💼</a>
+  </div>
+</div>
+
+<!-- SEARCH OVERLAY -->
+<div class="search-overlay" id="searchOverlay">
+  <button class="close-search" id="closeSearch">✕</button>
+
+  <input
+    type="search"
+    id="searchInput"
+    placeholder="Rechercher un article, un sujet…"
+  >
+</div>
+
+<!-- MENU -->
+<nav class="menu">
+    <nav class="menu">
+
+ <!-- Bouton hamburger -->
+  <button class="hamburger" id="openMenu" aria-label="Menu">
+    ☰
+  </button>
+</nav>
+    <a href="index.html">Accueil</a>
+    <a href="politique.html">Politique</a>
+    <a href="sport.html">Sport</a>
+    <a href="economie.html">Économie</a>
+    <a href="technologie.html">Technologie</a>
+    <a href="automobile.html">Automobile</a>
+    <a href="a-propos.html">À propos</a>
+    
+ <div class="nav-right">
+  <form class="search-form" onsubmit="return false;">
+    <input 
+      type="search"
+      id="searchInput"
+      placeholder="Rechercher..."
+    >
+    <button type="submit">🔍</button>
+  </form>
+</div>
+
+    <!-- Réseaux sociaux -->
+    <div class="social-icons">
+        <a href="https://www.instagram.com/abid.abdel2" target="_blank" aria-label="Instagram">
+            <i class="fab fa-instagram"></i>
+        </a>
+
+        <a href="https://wa.me/212622517368" target="_blank" aria-label="WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/abid-abdel" target="_blank" aria-label="LinkedIn">
+            <i class="fab fa-linkedin-in"></i>
+        </a>
+    </div>
+
+</div>
+
+</nav>
+
+</div>
+</header>
+
+<!-- MOBILE QUICK MENU -->
+<div class="mobile-quick-menu">
+  <a href="index.html">
+    <span class="icon">🏠</span>
+    <span class="label">Accueil</span>
+  </a>
+  <a href="politique.html">
+    <span class="icon">🏛️</span>
+    <span class="label">Politique</span>
+  </a>
+  <a href="sport.html">
+    <span class="icon">⚽</span>
+    <span class="label">Sport</span>
+  </a>
+  <a href="economie.html">
+    <span class="icon">📊</span>
+    <span class="label">Éco</span>
+  </a>
+  <a href="technologie.html">
+    <span class="icon">💻</span>
+    <span class="label">Tech</span>
+  </a>
+  <a href="automobile.html">
+    <span class="icon">🚗</span>
+    <span class="label">Auto</span>
+  </a>
+</div>
+
+<div class="meteo-bar">
+  <div class="meteo-bar-content">
+    <span class="meteo-title">🌤️ MÉTÉO MAROC</span>
+    <span id="casablanca" class="meteo-city">Casablanca --°C</span>
+    <span id="rabat" class="meteo-city">Rabat --°C</span>
+    <span id="marrakech" class="meteo-city">Marrakech --°C</span>
+    <span id="tanger" class="meteo-city">Tanger --°C</span>
+  </div>
+</div>
+
+
+
+
+<!-- HERO TOP -->
+<section class="home-hero">
+
+  <!-- EN VEDETTE -->
+  <div class="hero-main">
+    <span class="hero-label">EN VEDETTE</span>
+
+    <a href="article-bls-securite.html" class="hero-card">
+      <img src="Images/BLSTECH.jpeg" alt="BLS International">
+
+      <div class="hero-content">
+        <span class="tag technologie">TECHNOLOGIE</span>
+        <h2>BLS International renforce la cybersécurité des services de visa au Maroc</h2>
+        <p>
+          L’entreprise annonce le déploiement de dispositifs renforcés de protection
+          des données et de lutte contre la fraude.
+        </p>
+      </div>
+    </a>
+  </div>
+
+    <!-- tes side-mini ici -->
+      <!-- A NE PAS MANQUER -->
+  <aside class="hero-side">
+    <h3>À ne pas manquer</h3>
+
+    <a href="article-austral.html" class="side-mini">
+      <img src="Images/austral.jpg" alt="Renault Austral">
+      <div>
+        <span class="tag auto">AUTO</span>
+        <p>À 342 000 DH, la Renault Austral vise le segment premium</p>
+      </div>
+    </a>
+
+    <a href="article-ia.html" class="side-mini">
+  <img src="Images/ai.jpg" alt="Intelligence artificielle">
+  <div>
+    <span class="tag technologie">TECHNOLOGIE</span>
+    <p>Intelligence artificielle : nouveaux usages au Maroc</p>
+  </div>
+</a>
+
+<a href="article-renault-economie.html" class="side-mini">
+      <img src="Images/RenaultGroupMaroc.jpg" alt="Renault Maroc">
+      <div>
+        <span class="tag economie">ÉCONOMIE</span>
+        <p>Renault Group Maroc : pilier stratégique de l’économie</p>
+      </div>
+    </a>
+
+    <a href="article-reformes.html" class="side-mini">
+  <img src="Images/politique-reformes.jpg" alt="Réformes économiques">
+  <div>
+    <span class="tag politique">POLITIQUE</span>
+    <p>Réformes économiques : nouvelles mesures annoncées</p>
+  </div>
+</a>
+
+    <a href="article-botola-pro.html" class="side-mini">
+  <img src="Images/botola-pro.jpg" alt="Botola Pro">
+  <div>
+    <span class="tag sport">SPORT</span>
+    <p>Botola Pro : une saison plus compétitive que jamais</p>
+  </div>
+</a>
+
+  </aside>
+</section>
+  
+<!-- MAIN -->
+<main class="container home-layout">
+
+    <!-- COLONNE PRINCIPALE -->
+    <section class="main-content">
+
+        <!-- À LA UNE -->
+        <h2>À LA UNE</h2>
+
+        <div class="une-grid">
+
+            <!-- Renault Eco  -->
+            <div class="side-card">
+               <span class="tag economie">ÉCONOMIE</span>
+               
+    
+    <img src="Images/RenaultGroupMaroc.jpg" alt="Renault Group Maroc économie">
+
+    <h3>Renault Group Maroc : un pilier stratégique de l’économie nationale</h3>
+
+    <p>
+        En 2025, Renault Group Maroc confirme son rôle moteur dans
+        l’économie nationale avec une production massive et
+        des exportations vers plus de 60 pays.
+    </p>
+
+    <a href="article-renault-economie.html" class="read-more">Lire l’article</a>
+</div>
+
+            <!-- Dacia Bigster -->
+            <div class="side-card une-card">
+                <span class="tag auto">AUTO</span>
+                <img src="Images/bigster.jpg" alt="Dacia Bigster" class="une-image">
+                <h3>            Dacia Bigster au Maroc : un SUV robuste à partir de 259 500 DH.   </h3>
+                <p>
+                    Avec le Bigster, Dacia prépare un SUV plus grand,
+                    plus moderne et plus ambitieux.
+                </p>
+                <a href="article-bigster.html" class="read-more">Lire l’article</a>
+            </div>
+
+        </div>
+
+        <!-- ACTUALITÉS -->
+
+        <h2>Actualités</h2>
+        <div class="news-grid">
+<div class="side-card">
+    <img src="Images/politique-dialogue.jpg" alt="Dialogue social" class="card-image">
+
+    <span class="tag politique">POLITIQUE</span>
+    <h3>Dialogue social : reprise des négociations</h3>
+    <p>Les discussions portent sur les salaires et la réforme des retraites.</p>
+    <a href="article-dialogue.html" class="read-more">Lire l’article</a>
+</div>
+
+            <div class="side-card">
+              <img src="Images/economie1.jpg" class="card-image">
+               <span class="tag economie">ÉCONOMIE</span>
+                <h3>Croissance : les nouvelles prévisions</h3>
+                <p>Les indicateurs montrent une reprise progressive de l’activité.</p>
+                <a href="article-croissance.html" class="read-more">Lire l’article</a>
+            </div>
+
+            <div class="side-card">
+                <img src="Images/ai.jpg" class="card-image">
+                <span class="tag technologie">TECHNOLOGIE</span>
+                <h3>Intelligence artificielle : nouveaux usages</h3>
+                <p>L’IA transforme les secteurs publics et privés.</p>
+                <a href="article-ia.html" class="read-more">Lire l’article</a>
+            </div>
+
+            <div class="side-card">
+                 <img src="Images/botola-pro.jpg"alt="Botola Pro Maroc"class="card-image">
+                <span class="tag sport">SPORT</span>
+                <h3>Football :Botola Pro : une saison plus compétitive que jamais</h3>
+                <p>Le championnat marocain connaît une intensité accrue
+            avec plusieurs clubs en lice pour le titre.</p>
+                <a href="article-botola-pro.html" class="read-more">Lire l’article</a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ASIDE -->
+    <aside class="side-articles">
+
+        <a href="article-austral.html" class="article-link">
+            <div class="side-card">
+                <img src="Images/austral.jpg" alt="Renault Austral" class="side-image">
+                <span class="tag auto">AUTO</span>
+                <h3>À 342 000 DH, la Renault Austral vise le segment premium.</h3>
+                <p>Renault modernise son SUV Austral avec un design affiné et des équipements high-tech.</p>
+            </div>
+        </a>
+
+        <a href="article-territory.html" class="article-link">
+            <div class="side-card">
+                <img src="Images/territory.JPG" alt="territory" class="side-image">
+                <span class="tag auto">AUTO</span>
+                <h3>La nouvelle Ford Territory : un SUV pensé pour le quotidien moderne</h3>
+                <p>Ford renouvelle son SUV Territory avec un design plus affirmé,
+                    des technologies embarquées modernes et un positionnement pensé
+                    pour les familles urbaines.</p>
+            </div>
+        </a>
+
+    </aside>
+
+</main>
+
+<!-- NEWSLETTER -->
+<section class="newsletter">
+  <div class="newsletter-inner">
+    <h3>📩 Ne ratez aucune actualité</h3>
+    <p>
+      Recevez chaque semaine les articles essentiels de
+      <strong>MarocNews24</strong> directement dans votre boîte mail.
+    </p>
+
+    <form class="newsletter-form">
+      <input 
+        type="email" 
+        placeholder="Votre adresse email"
+        required
+      >
+      <button type="submit">S’abonner</button>
+    </form>
+
+    <small>
+      Pas de spam. Désinscription possible à tout moment.
+    </small>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer-contact">
+
+  <div class="footer-inner">
+    <span class="footer-title">Contact</span>
+
+    <div class="footer-links">
+      <a href="mailto:abid.abdel2@gmail.com">📧 abid.abdel2@gmail.com</a>
+      <a href="https://wa.me/212622517368" target="_blank">📱 +212 622 517 368</a>
+      <a href="https://www.instagram.com/abid.abdel2" target="_blank">📸 @abid.abdel2</a>
+      <a href="https://www.linkedin.com/in/abid-abdel" target="_blank">💼 abid abdel</a>
+    </div>
+
+    <div class="footer-copy">
+      © 2026 MarocNews24 — Tous droits réservés
+    </div>
+  </div>
+
+</footer>
+
+
+<!-- SCRIPT MENU ACTIF -->
+    <script>
+      const currentPage = window.location.pathname.split("/").pop();
+
+      document.querySelectorAll(".menu a").forEach(link => {
+        if (link.getAttribute("href") === currentPage) {
+          link.classList.add("active");
+        }
+      });
+    </script>
+
+<!-- MENU OVERLAY -->
+<div class="menu-overlay" id="menuOverlay">
+  <div class="menu-panel">
+
+    <div class="menu-header">
+      <span>Suivez-nous sur :</span>
+      <button class="close-btn" id="closeMenu">✕</button>
+    </div>
+
+    <!-- ICÔNES SOCIALES -->
+    <div class="menu-social">
+      <a href="https://www.instagram.com/abid.abdel2" target="_blank" aria-label="Instagram">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://wa.me/212622517368" target="_blank" aria-label="WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/in/abid-abdel" target="_blank" aria-label="LinkedIn">
+        <i class="fab fa-linkedin-in"></i>
+      </a>
+    </div>
+
+    <ul class="menu-links">
+      <li><a href="index.html">Tous les articles</a></li>
+      <li><a href="politique.html">Politique</a></li>
+      <li><a href="economie.html">Économie</a></li>
+      <li><a href="technologie.html">Technologie</a></li>
+      <li><a href="sport.html">Sport</a></li>
+      <li><a href="automobile.html">Automobile</a></li>
+      <li><a href="a-propos.html">À propos</a></li>
+    </ul>
+
+  </div>
+</div>
+
+<script>
+  const openMenu = document.getElementById("openMenu");
+  const closeMenu = document.getElementById("closeMenu");
+  const menuOverlay = document.getElementById("menuOverlay");
+
+  openMenu.addEventListener("click", () => {
+    menuOverlay.classList.add("active");
+  });
+
+  closeMenu.addEventListener("click", () => {
+    menuOverlay.classList.remove("active");
+  });
+</script>
+
+<script>
+const dateElement = document.getElementById("current-date");
+
+const options = {
+    weekday: 'long',
+    year: 'numeric',
+    month: 'long',
+    day: 'numeric'
+};
+
+const today = new Date();
+dateElement.textContent = today.toLocaleDateString('fr-FR', options);
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+  console.log("✅ Script chargé");
+
+  const input = document.querySelector("#searchInput");
+  const cards = document.querySelectorAll(".side-card");
+
+  console.log("🔍 Input trouvé :", input);
+  console.log("📰 Nombre d’articles :", cards.length);
+
+  if (!input || cards.length === 0) {
+    console.error("❌ Input ou articles introuvables");
+    return;
+  }
+
+  input.addEventListener("input", () => {
+    const value = input.value.toLowerCase();
+    console.log("⌨️ Recherche :", value);
+
+    cards.forEach(card => {
+      const match = card.textContent.toLowerCase().includes(value);
+      card.style.display = match ? "" : "none";
+    });
+  });
+
+  input.addEventListener("keydown", e => {
+    if (e.key === "Enter") {
+      e.preventDefault();
+      console.log("⛔ Entrée bloquée");
+    }
+  });
+});
+</script>
+<script>
+const searchPanel = document.getElementById("searchPanel");
+document.getElementById("openSearch").onclick = () => {
+  searchPanel.style.display = "block";
+  document.getElementById("searchInput").focus();
+};
+document.getElementById("closeSearch").onclick = () => {
+  searchPanel.style.display = "none";
+};
+</script>
+<script>
+const mobileMenu = document.getElementById("mobileMenu");
+
+document.getElementById("mobileMenuBtn").onclick = () => {
+  mobileMenu.classList.add("active");
+};
+
+document.getElementById("closeMobileMenu").onclick = () => {
+  mobileMenu.classList.remove("active");
+};
+</script>
+
+<script>
+const searchOverlay = document.getElementById("searchOverlay");
+const openSearchBtn = document.getElementById("mobileSearchBtn");
+const closeSearchBtn = document.getElementById("closeSearch");
+const searchInput = document.getElementById("searchInput");
+
+openSearchBtn.onclick = () => {
+  searchOverlay.classList.add("active");
+  setTimeout(() => searchInput.focus(), 300);
+};
+
+closeSearchBtn.onclick = () => {
+  searchOverlay.classList.remove("active");
+};
+</script>
+
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+
+  const apiKey = "603b280813a10409c42dc6ea1e4a1770";
+
+  const cities = {
+    casablanca: { name: "Casablanca", query: "Casablanca,MA" },
+    rabat: { name: "Rabat", query: "Rabat,MA" },
+    marrakech: { name: "Marrakech", query: "Marrakech,MA" },
+    tanger: { name: "Tangier", query: "Tangier,MA" }
+  };
+
+  Object.keys(cities).forEach(id => {
+    fetch(`https://api.openweathermap.org/data/2.5/weather?q=${cities[id].query}&units=metric&appid=${apiKey}`)
+      .then(res => {
+        if (!res.ok) throw new Error("API error");
+        return res.json();
+      })
+      .then(data => {
+        document.getElementById(id).textContent =
+          `${cities[id].name} ${Math.round(data.main.temp)}°C`;
+      })
+      .catch(() => {
+        document.getElementById(id).textContent =
+          `${cities[id].name} N/A`;
+      });
+  });
+
+});
+</script>
+
+
+</body>
+</html>
